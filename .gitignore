@@ -1,0 +1,5 @@
+editor
+*.o
+output.bin
+bigfile.txt
+build/
