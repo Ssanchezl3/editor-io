@@ -1,9 +1,13 @@
 CC=gcc
+
 CFLAGS=-Wall -Wextra -O2 -g
+
 INCLUDES=-Iinclude
-LDFLAGS=-lz
+
+LDFLAGS=-lz -lcrypto
 
 SRC=$(wildcard src/*.c)
+
 OBJ=$(SRC:.c=.o)
 
 TARGET=editor
